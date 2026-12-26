@@ -46,14 +46,14 @@ Measure each example in its source, with a small script: one row per example, on
 
 | Finding | In the skill |
 |---|---|
-| Identical everywhere | identity ("6 out of 6"), or limit if the tool imposes it |
-| Varies | setting: usual value, and what it follows. The range of the examples is not a ban, but leaving it shows in the check and has to be justified |
+| Identical everywhere | identity ("6 out of 6"), or limit if the tool imposes it. Visible and never said by the person: ask first |
+| Varies | setting: usual value, and what it follows. The range of the examples is not a ban, but leaving it shows in the check and is explained in one line |
 | All but one, with no written reason | the rule alone. Tell the person about the odd one, the skill does not mention it |
 | A single example | setting, "observed once". Identity only if the person said so |
 
 For each setting, look in the sources for **what depends on it**: neighbouring parts, framing, shared scripts, weight limits. That is what breaks when you enlarge or change the shape.
 
-Check at the end: every identity rule is true for every approved example.
+Check at the end: every identity rule is true for every approved example, except where the person has since decided otherwise.
 
 ## Without finished work
 1. First do **one attempt without a skill** on a real small request. What is already good has no place in the skill.

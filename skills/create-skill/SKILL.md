@@ -29,11 +29,11 @@ Open `references/extract.md`: it says how to reread the history and what to take
 Keep the path that works, not the story.
 
 ## 2. Measure the result
-The finished examples say what to aim for. Measure them **all**, by script, with the list in `references/extract.md`. What is constant everywhere is a rule, even if the person never said it.
+The finished examples say what to aim for. Measure them **all**, by script, with the list in `references/extract.md`. What is constant everywhere is a rule, even if the person never said it, but **seen is not wanted**: approving a whole is not approving each detail.
 
 **Gate**: every line of that list has its number, copied into "Measures" in the template, or "not applicable". The script becomes `check.py`. "Short", "readable" or "a few" means a measure was forgotten. The longest sentence in the examples has 15 words? The rule is "15 words at most".
 
-A skill reproduces the level of what it is given. Tell the person about a visible flaw before it becomes a rule.
+A skill reproduces the level of what it is given. **Before writing (step 4), show the person** the visible flaws and the rules they never said but would notice in the result (relief, colours, order of the parts), five at most, in plain words, and ask which ones they want. No answer possible: mark each one "seen, never said: to confirm" in the skill. Invisible technical constants need no question.
 
 **What is still missing**: list what the fresh AI will need to know and that neither the trace nor the examples say (technique, standard, format, version, references for a theme), and what a very good professional of the field would also require. Certain and stable: write it. Otherwise, search the Internet, official source first, and note the address and the date. No access: "to confirm".
 
@@ -43,7 +43,7 @@ Answer in writing, in one or two lines.
 2. **Which 3 to 5 decisions make the quality?** For each one: what to know before deciding, where to find it (closest example, measure, Internet), how to choose. The skill guides the decision, it does not take it instead: "Decisions" in the template.
 3. **What is the status of each finding?** Table below.
 4. **What will be asked next?** 5 different requests: another theme, much bigger, another shape, touching up an existing one, "make 20 of them". For each: what stays, what changes, what breaks if only that is changed.
-5. **How will it know on its own that it succeeded?** First **the goal** (does the end user get there, step by step?), then the format, with a measure, a script or a picture: a result can follow every rule and miss its goal.
+5. **How will it know on its own that it succeeded?** First **the goal** (does the end user get there, step by step?), then the format, with a measure, a script or a picture: a result can follow every rule and miss its goal. And **in every place and size where it will be used**, not only the one of the example.
 
 | Status | What it is | In the skill |
 |---|---|---|
@@ -81,7 +81,7 @@ Start from `assets/template.md`, remove the empty sections.
 | Where | What |
 |---|---|
 | `SKILL.md` | everything that is needed every time, the essentials at the top. Often 60 to 150 lines, less than 500 |
-| `scripts/` | what the AI would rewrite every time. **Deliverable made by code**: the style becomes functions with parameters, the next one only writes its subject. And `check.py`, a single command at the end, if the result can be measured: each measure of the new one **next to the minimum and maximum of the examples**. Measure the examples **only once** and keep the numbers in a file: this script is run twenty times, it must answer in less than 10 seconds. It must accept every approved example, refuse one falsified copy **per rule, even half** (a piece of the forbidden word, a synonym), and let through a very different variant and each case planned in "Adapting to the request". It blocks only on identity and limits; a setting outside the examples gives a notice, to be fixed unless the request requires it |
+| `scripts/` | what the AI would rewrite every time. **Deliverable made by code**: the style becomes functions with parameters, the next one only writes its subject. And `check.py`, a single command at the end, if the result can be measured: each measure of the new one **next to the minimum and maximum of the examples**. Measure the examples **only once** and keep the numbers in a file: this script is run twenty times, it must answer in less than 10 seconds. It must accept every approved example (except on a point the person has since refused: there it reports the old ones and blocks the new), refuse one falsified copy **per rule, even half** (a piece of the forbidden word, a synonym), and let through a very different variant and each case planned in "Adapting to the request". It blocks only on identity and limits; a setting outside the examples gives a notice, which informs and never decides: what the request or its theme evokes at once comes before zero notices |
 | `assets/` | the finished creations. Beyond three, a catalogue (name, what it shows, file): open the **two closest** to the request, never all of them |
 | `references/` | a detail that is only useful in some cases, with the condition for opening it |
 
@@ -100,7 +100,7 @@ Start from `assets/template.md`, remove the empty sections.
 Two agents are enough: the attempt without the skill, the test with it. Beyond six, announce the number and wait for a yes. No agent available: redo the task following only the text, and say that the test is not independent. Work on a copy, give the agent the only folder it may write to, nothing sent or published, then check that it changed nothing elsewhere.
 
 ## 6. Report
-The name and the `/command`, the chosen process in three lines, the rules discovered that the person had never said, the result of the test, what remains to confirm. Three questions at most. Never a score given from reading alone.
+The name and the `/command`, the chosen process in three lines, the rules seen but never said and what the person decided, the result of the test, what remains to confirm. Three questions at most. Never a score given from reading alone.
 
 A skill matures with use: tell the person to report what fails, each real correction becomes a line (`references/repair.md`).
 

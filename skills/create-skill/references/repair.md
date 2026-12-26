@@ -18,7 +18,7 @@ Some tools show only the name: it must be enough to guess the use.
 
 ## It triggers but gives a bad result
 1. Start from the failed result and the exact remark. No failed example: ask for one, or provoke it with a test.
-2. Find the cause: rule missing, rule present but not read (too low, in a reference never opened), vague rule, two rules that contradict each other, wrong rule.
+2. Find the cause: rule missing, rule present but not read (too low, in a reference never opened), vague rule, two rules that contradict each other, wrong rule (often: seen in an example, never wanted).
 3. Fix the faulty rule instead of adding one next to it. Missing rule: take it from the original trace with `extract.md`, not from the current skill or from memory. A summary of a summary loses something each time.
 4. Replay the failed case **and** a case that worked. Compare the two versions without telling the judging agent which one is new. If they are equal, keep the old one.
 

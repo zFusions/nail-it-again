@@ -37,7 +37,7 @@ The helper scripts need Python 3, nothing else.
 ## Why it works
 
 - **It rereads what really happened.** After a few hours, an AI only remembers a summary. A script goes back to the full history on your computer: what you said, what failed, what fixed it. Nothing is sent anywhere. (Claude Code only. With other tools, export the chat.)
-- **It measures your finished work** and finds rules you never said out loud.
+- **It measures your finished work** and finds rules you never said out loud. Then it shows you the visible ones and asks which you really want.
 - **It separates style from settings.** What makes the series recognisable stays. Size, shape and theme can change. Hard limits are written down.
 - **It looks things up** when it does not know, and tells the new skill when to do the same.
 - **It keeps a list of ideas already used**, so a new chat does not make the same thing twice.
@@ -59,6 +59,8 @@ We made skills from one or two finished examples, then gave each skill to a fres
 ![Left: the original. Right: the ice version.](docs/ice.png)
 
 **What failed on the way.** The first ice airship kept its brown wood, because the skill had turned a guess into a rule. The first running plans followed every rule, but one beginner plan jumped from 6 to 30 minutes of running. Both causes are now fixed in the method, and we ran both again.
+
+**What failed in real use.** The best approved fences of a game had raised floors (craters, slabs), so the skill made it a rule. Nobody had ever asked for raised floors. Since 1.3.1, what is only *seen* in your examples is no longer taken for what you *want*. We replayed the case once: its first question was "raised patterns, or a flat floor?".
 
 ### Compared with writing-skills
 
