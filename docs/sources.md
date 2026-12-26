@@ -2,7 +2,7 @@
 
 A document of the repository, outside the skill: the AI never loads it. Tests to replay: `evals.json`. Most studies are preprints: trends, not guarantees.
 
-**All the tests below were run with the French version of the instructions.** The English version is its translation, rule by rule. It was tried once, on a request in French.
+**All the tests below were run with the French version of the instructions.** The English version is its translation, rule by rule. It was tried twice, on the same request in French: the first skill came out in French but without its accents, a line was added, and the second one had them.
 
 ## Official
 - Open format: https://agentskills.io/specification (name 64 characters, description 1024, one level of references)
