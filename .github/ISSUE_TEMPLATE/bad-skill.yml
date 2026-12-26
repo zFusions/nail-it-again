@@ -1,0 +1,29 @@
+name: The skill it made is not good
+description: Tell us what you asked for and what went wrong. A real failure is how this project improves.
+labels: [bad-skill]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Remove passwords, keys, names and private data before you post.
+  - type: textarea
+    id: asked
+    attributes: { label: "What did you ask create-skill to make?", placeholder: "Paste your exact words." }
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes: { label: "What did it have to work from?", placeholder: "Nothing, one finished example, ten examples, a long session..." }
+    validations: { required: true }
+  - type: textarea
+    id: then
+    attributes: { label: "What did you ask the new skill to do?", placeholder: "Paste your exact words." }
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes: { label: "What was wrong with the result?", placeholder: "Expected / got. A picture or a file helps." }
+    validations: { required: true }
+  - type: textarea
+    id: skill
+    attributes: { label: The SKILL.md it wrote, render: markdown }
+  - type: input
+    id: tool
+    attributes: { label: AI tool and model }

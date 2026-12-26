@@ -1,0 +1,8 @@
+{
+  "name": "nail-it-again",
+  "description": "The create-skill skill by zFusions.",
+  "owner": { "name": "zFusions", "url": "https://github.com/zFusions" },
+  "plugins": [
+    { "name": "nail-it-again", "source": "./", "description": "Turn work you nailed once into a skill that does it again." }
+  ]
+}

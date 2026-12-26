@@ -1,0 +1,8 @@
+{
+  "name": "nail-it-again",
+  "version": "1.3.0",
+  "description": "Turn work you nailed once into a skill that lets any fresh AI session do it again, or do something new in the same style.",
+  "author": { "name": "zFusions", "url": "https://github.com/zFusions" },
+  "license": "MIT",
+  "keywords": ["skills", "skill-creator", "context", "handoff"]
+}
